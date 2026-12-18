@@ -41,6 +41,8 @@ API, no x402 payment, no fabricated summaries.
 
 ## Quick start
 
+### Install
+
 ```sh
 git clone https://github.com/hunterlaidlawwork/researcher-loop-rs.git
 cd researcher-loop-rs
@@ -54,7 +56,9 @@ research-worker cron install --dry-run
 research-worker cron install --at 07:30 --profile researcher
 ```
 
-Requirements: Linux x86_64, Rust (2021 edition) to build, `curl` only for the prebuilt fallback
+### Requirements
+
+Linux x86_64, Rust (2021 edition) to build, `curl` only for the prebuilt fallback
 path. `plan` works without any key (keyless OVHcloud; `free-council` optional). `teach` needs
 `littlebit` on `PATH`; `cron install` needs `hermes` and `systemctl --user`.
 
@@ -181,6 +185,11 @@ RUSTDOCFLAGS='-D warnings' cargo doc --locked --no-deps --document-private-items
 cargo build --release --locked --bin research-worker
 sh -n install.sh && sh -n examples/demo.sh
 ```
+
+## Credits
+
+- **noname** by [@noname-tools/noname](https://github.com/noname-tools/noname) — README presentation and terminal layout inspired by it; not affiliated.
+- **ASCII header** — drawn by LO.
 
 ## License
 
