@@ -3,6 +3,7 @@
 
 use serde::{Deserialize, Serialize};
 use std::fs;
+#[cfg(unix)]
 use std::os::unix::fs::PermissionsExt;
 use std::path::{Path, PathBuf};
 use std::process::Command;
@@ -319,10 +320,13 @@ pub fn install(opts: &CronInstallOptions) -> CronReport {
             fs::create_dir_all(parent).map_err(|e| format!("creating {}: {e}", parent.display()))?;
         }
         fs::write(path, content).map_err(|e| format!("writing {}: {e}", path.display()))?;
+        #[cfg(unix)]
         if let Some(m) = mode {
             fs::set_permissions(path, fs::Permissions::from_mode(m))
                 .map_err(|e| format!("chmod {}: {e}", path.display()))?;
         }
+        #[cfg(not(unix))]
+        let _ = mode;
         Ok(())
     };
     if let Err(e) = file_write(&script_path, &script_content, Some(0o755)) {
