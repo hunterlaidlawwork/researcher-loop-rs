@@ -246,7 +246,7 @@ Thank you to everyone whose work this part stands on.
 - **Rust, Cargo, clippy and rustfmt** — the Rust Project Developers and contributors (rust-lang.org); everything here is Rust.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — the Hermes Agent gateway, CLI, protocol and docs this part plugs into; thank you to Nous Research and every Hermes contributor.
 - [noname-tools/noname](https://github.com/noname-tools/noname) — the Hermes stack's README presentation is inspired by it; not affiliated, and no code was copied.
-- [hunterlaidlawwork/hermes-stack](https://github.com/hunterlaidlawwork/hermes-stack) — the umbrella manifest, install order and stack contract this part lives in; thank you, Hunter.
+- [hunterlaidlawwork/hermes-stack](https://github.com/hunterlaidlawwork/hermes-stack) — the umbrella manifest, install order and stack contract this part lives in.
 - **Free research sources** — arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, Hugging Face, GitHub, Wikipedia and the BluePages free-priced catalog. Thank you to these projects for keeping public, free access open.
 
 **Direct dependencies** (`Cargo.toml`; versions from `Cargo.lock`)
@@ -263,7 +263,7 @@ Thank you to everyone whose work this part stands on.
 
 **Notes**
 
-- **ASCII header** — drawn by LO.
+- **ASCII header** — original art for this README.
 
 **AI-assisted:** Anthropic Claude via the Claude Code CLI (`claude -p`), OpenAI Codex CLI (`codex exec`), and DeepSeek (`deepseek/deepseek-v4.1-flash-1214` via OpenRouter) for delegated parts — run under the Hermes Agent profile and Hermes Powerkit tooling. Thank you to Anthropic, OpenAI, DeepSeek and Nous Research.
 
