@@ -8,12 +8,12 @@
 **Free research worker: cited digests, extractive LittleBit datasets, free LLM planning, zero paid APIs.**
 
 [![Rust](https://img.shields.io/badge/rust-2021-orange?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org)
-[![CI](https://img.shields.io/github/actions/workflow/status/hunterlaidlawwork/researcher-loop-rs/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/hunterlaidlawwork/researcher-loop-rs/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/Hermes-cli-rs/researcher-loop-rs/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/Hermes-cli-rs/researcher-loop-rs/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue?style=flat-square)](#license)
 [![platform](https://img.shields.io/badge/platform-Linux%20x86__64-9aa7b4?style=flat-square&logo=linux&logoColor=white)](#requirements)
 [![sources](https://img.shields.io/badge/free%20sources-9-2ea043?style=flat-square)](#sources)
 [![paid APIs](https://img.shields.io/badge/paid%20APIs-none-8a5cf6?style=flat-square)](#free-only-by-construction)
-[![version](https://img.shields.io/badge/version-0.1.0-informational?style=flat-square)](https://github.com/hunterlaidlawwork/researcher-loop-rs/releases/latest)
+[![version](https://img.shields.io/badge/version-0.1.0-informational?style=flat-square)](https://github.com/Hermes-cli-rs/researcher-loop-rs/releases/latest)
 
 <img src="docs/img/hero.png" alt="research-worker plan, run and teach — real measured output" width="820">
 
@@ -40,36 +40,37 @@ Everything is Rust: one binary per job, egui for GUIs, no Python/Node runtimes i
 
 | Part | Role |
 |---|---|
-| [hermes-powerkit](https://github.com/hunterlaidlawwork/hermes-powerkit) | setup and control plane |
-| [littlebit-hermes-rs](https://github.com/hunterlaidlawwork/littlebit-hermes-rs) | local skill runtime and tiny models |
-| [lobby-multiplayer-rs](https://github.com/hunterlaidlawwork/lobby-multiplayer-rs) | multi-agent build board and group council |
-| [free-council-rs](https://github.com/hunterlaidlawwork/free-council-rs) | free LLM tracker, key page and councils |
-| [lobby-hub-rs](https://github.com/hunterlaidlawwork/lobby-hub-rs) | group-question HTTP hub |
-| [hermes-tui-rs](https://github.com/hunterlaidlawwork/hermes-tui-rs) | terminal front-end |
-| [researcher-loop-rs](https://github.com/hunterlaidlawwork/researcher-loop-rs) | free research worker feeding LittleBit |
-| [audit-agent-rs](https://github.com/hunterlaidlawwork/audit-agent-rs) | repo and stack audit CLI |
-| [powerkit-android](https://github.com/hunterlaidlawwork/powerkit-android) | one-click hub and Android app |
-| [bot-avatars-rs](https://github.com/hunterlaidlawwork/bot-avatars-rs) | procedural avatar generator |
-| [platform-dev-rs](https://github.com/hunterlaidlawwork/platform-dev-rs) | multi-platform dev and emulation CLI + skills |
-| [config-ref-rs](https://github.com/hunterlaidlawwork/config-ref-rs) | agent CLI (Claude Code) config interop and inspector |
-| [license-guard-rs](https://github.com/hunterlaidlawwork/license-guard-rs) | licence policy check and licence-writing CLI + skill |
-| [host-exec-rs](https://github.com/hunterlaidlawwork/host-exec-rs) | token-gated loopback host-command bridge |
-| [agent-cli-rs](https://github.com/hunterlaidlawwork/agent-cli-rs) | clean-room agentic coding CLI |
-| [imgrid-rs](https://github.com/hunterlaidlawwork/imgrid-rs) | image-grid cut/pack and text-to-PNG token savings CLI + skill |
+| [hermes-powerkit](https://github.com/Hermes-cli-rs/hermes-powerkit) | setup and control plane |
+| [littlebit-hermes-rs](https://github.com/Hermes-cli-rs/littlebit-hermes-rs) | local skill runtime and tiny models |
+| [lobby-multiplayer-rs](https://github.com/Hermes-cli-rs/lobby-multiplayer-rs) | multi-agent build board and group council |
+| [free-council-rs](https://github.com/Hermes-cli-rs/free-council-rs) | free LLM tracker, key page and councils |
+| [lobby-hub-rs](https://github.com/Hermes-cli-rs/lobby-hub-rs) | group-question HTTP hub |
+| [hermes-tui-rs](https://github.com/Hermes-cli-rs/hermes-tui-rs) | terminal front-end |
+| [researcher-loop-rs](https://github.com/Hermes-cli-rs/researcher-loop-rs) | free research worker feeding LittleBit |
+| [audit-agent-rs](https://github.com/Hermes-cli-rs/audit-agent-rs) | repo and stack audit CLI |
+| [powerkit-android](https://github.com/Hermes-cli-rs/powerkit-android) | one-click hub and Android app |
+| [bot-avatars-rs](https://github.com/Hermes-cli-rs/bot-avatars-rs) | procedural avatar generator |
+| [platform-dev-rs](https://github.com/Hermes-cli-rs/platform-dev-rs) | multi-platform dev and emulation CLI + skills |
+| [config-ref-rs](https://github.com/Hermes-cli-rs/config-ref-rs) | agent CLI (Claude Code) config interop and inspector |
+| [license-guard-rs](https://github.com/Hermes-cli-rs/license-guard-rs) | licence policy check and licence-writing CLI + skill |
+| [host-exec-rs](https://github.com/Hermes-cli-rs/host-exec-rs) | token-gated loopback host-command bridge |
+| [agent-cli-rs](https://github.com/Hermes-cli-rs/agent-cli-rs) | clean-room agentic coding CLI |
+| [imgrid-rs](https://github.com/Hermes-cli-rs/imgrid-rs) | image-grid cut/pack and text-to-PNG token savings CLI + skill |
 | triad-forge-rs | self-authorized security testing (web DAST, SAST sinks, LLM probes, AI-defense adversary) + SARIF and fix queue |
 | secure-tree-rs | repo inventory, git-bundle backup, restore proof, encrypted single-repo snapshot and GitHub hardening CLI + skill |
 | ciphersphere-rs | encrypted messaging core: identities, sealed envelopes, encrypted group state, local blind relay |
 | ballast-rs | investor toolkit: measured strategies, portfolio sizing and drift, bootstrap projections, risk quiz, live quotes |
-| jarvis-vr-rs | voice assistant core and VR client protocol hub |
+| jarvis-vr-rs | voice assistant core, VR client protocol hub and installable WebXR app for Hermes |
 | demiurge-rs | Demiurge studio core (Rust): requests, kinds, measured gate, pricing, catalogue, storefront serve/export, egui floor window |
 | announce-rs | release announcer for X and LinkedIn |
 | oldpy-rs | parity smoke test |
 | hermes-port-rs | port a machine's prior AI setup into Hermes — scan, plan, safe apply, Rust rebuild plans |
-| [artbridge-rs](https://github.com/hunterlaidlawwork/artbridge-rs) | bridge and control client for 19 installed design apps |
+| [artbridge-rs](https://github.com/Hermes-cli-rs/artbridge-rs) | bridge and control client for 19 installed design apps |
+| [token-spend-rs](https://github.com/Hermes-cli-rs/token-spend-rs) | token cost and spend analysis |
 
-- **How it works together:** [HOW-IT-WORKS.md](https://github.com/hunterlaidlawwork/hermes-stack/blob/main/HOW-IT-WORKS.md)
-- **Stack manifest:** [stack.json](https://github.com/hunterlaidlawwork/hermes-stack/blob/main/stack.json) · stack version `0.1.0` · this part `researcher-loop-rs` synced from commit `48bd58a`
-- **Self-description:** `stack-part.json` · **Canonical excerpt:** [POSITIONING.md](https://github.com/hunterlaidlawwork/hermes-stack/blob/main/POSITIONING.md)
+- **How it works together:** [HOW-IT-WORKS.md](https://github.com/Hermes-cli-rs/hermes-stack/blob/main/HOW-IT-WORKS.md)
+- **Stack manifest:** [stack.json](https://github.com/Hermes-cli-rs/hermes-stack/blob/main/stack.json) · stack version `0.1.0` · this part `researcher-loop-rs` synced from commit `ef8e3ec`
+- **Self-description:** `stack-part.json` · **Canonical excerpt:** [POSITIONING.md](https://github.com/Hermes-cli-rs/hermes-stack/blob/main/POSITIONING.md)
 <!-- STACK:AUTO:END stack -->
 
 ## About
@@ -95,7 +96,7 @@ API, no x402 payment, no fabricated summaries.
 ### Install
 
 ```sh
-git clone https://github.com/hunterlaidlawwork/researcher-loop-rs.git
+git clone https://github.com/Hermes-cli-rs/researcher-loop-rs.git
 cd researcher-loop-rs
 ./install.sh                      # build, install ~/.local/bin/research-worker, copy the skill
 
@@ -214,8 +215,8 @@ next step is written to the teach report.
 | Tool | What it is | How it plugs in |
 |---|---|---|
 | **researcher-loop-rs** (this repo) | Free research worker + LittleBit dataset pipeline | Writes digests, notes and extractive JSONL |
-| **[littlebit-hermes-rs](https://github.com/hunterlaidlawwork/littlebit-hermes-rs)** | Local skill runtime + distill dataset builder | `teach` rebuilds the profile pack, stages rows and runs `distill build` |
-| **[free-council-rs](https://github.com/hunterlaidlawwork/free-council-rs)** | Free LLM seat tracker and council | Last planner fallback when keyless OVHcloud / OpenRouter free are rate-limited |
+| **[littlebit-hermes-rs](https://github.com/Hermes-cli-rs/littlebit-hermes-rs)** | Local skill runtime + distill dataset builder | `teach` rebuilds the profile pack, stages rows and runs `distill build` |
+| **[free-council-rs](https://github.com/Hermes-cli-rs/free-council-rs)** | Free LLM seat tracker and council | Last planner fallback when keyless OVHcloud / OpenRouter free are rate-limited |
 | **[hermes-agent](https://hermes-agent.nousresearch.com/docs)** | Agent runtime with cron | Token-free `--no-agent --script` job on the researcher profile |
 
 ## Docs
@@ -246,7 +247,7 @@ Thank you to everyone whose work this part stands on.
 - **Rust, Cargo, clippy and rustfmt** — the Rust Project Developers and contributors (rust-lang.org); everything here is Rust.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — the Hermes Agent gateway, CLI, protocol and docs this part plugs into; thank you to Nous Research and every Hermes contributor.
 - [noname-tools/noname](https://github.com/noname-tools/noname) — the Hermes stack's README presentation is inspired by it; not affiliated, and no code was copied.
-- [hunterlaidlawwork/hermes-stack](https://github.com/hunterlaidlawwork/hermes-stack) — the umbrella manifest, install order and stack contract this part lives in.
+- [Hermes-cli-rs/hermes-stack](https://github.com/Hermes-cli-rs/hermes-stack) — the umbrella manifest, install order and stack contract this part lives in.
 - **Free research sources** — arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, Hugging Face, GitHub, Wikipedia and the BluePages free-priced catalog. Thank you to these projects for keeping public, free access open.
 
 **Direct dependencies** (`Cargo.toml`; versions from `Cargo.lock`)

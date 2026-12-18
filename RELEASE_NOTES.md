@@ -37,7 +37,7 @@ teaches the researcher pack, and installs daily Hermes cron + systemd timer auto
 ## Install
 
 ```sh
-git clone https://github.com/hunterlaidlawwork/researcher-loop-rs.git
+git clone https://github.com/Hermes-cli-rs/researcher-loop-rs.git
 cd researcher-loop-rs && ./install.sh
 ```
 

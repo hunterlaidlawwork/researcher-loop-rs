@@ -44,5 +44,5 @@ External commands invoked with fixed argument arrays (no shell): `littlebit`, `h
 ## Reporting
 
 Open a private security advisory at
-<https://github.com/hunterlaidlawwork/researcher-loop-rs/security/advisories/new> for key handling,
+<https://github.com/Hermes-cli-rs/researcher-loop-rs/security/advisories/new> for key handling,
 data provenance, cron/systemd or injection issues. Do not paste `.env` contents or keys.

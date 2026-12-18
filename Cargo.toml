@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 license = "MIT OR Apache-2.0"
 description = "Free research worker: BluePages free skills, open science APIs, free LLM query planning, and a LittleBit dataset/teach pipeline"
-repository = "https://github.com/hunterlaidlawwork/researcher-loop-rs"
+repository = "https://github.com/Hermes-cli-rs/researcher-loop-rs"
 readme = "README.md"
 
 [[bin]]

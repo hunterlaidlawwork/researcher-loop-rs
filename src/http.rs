@@ -6,7 +6,7 @@ use std::time::Duration;
 
 /// User agent sent on every request.
 pub const USER_AGENT: &str =
-    "research-worker/0.1 (free research loop; +https://github.com/hunterlaidlawwork/researcher-loop-rs)";
+    "research-worker/0.1 (free research loop; +https://github.com/Hermes-cli-rs/researcher-loop-rs)";
 
 /// HTTP response with status, body and the headers the adapters care about.
 #[derive(Debug, Clone)]
