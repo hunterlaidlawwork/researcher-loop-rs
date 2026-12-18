@@ -1,0 +1,25 @@
+{
+  "status": "ok",
+  "message": {
+    "items": [
+      {
+        "DOI": "10.5555/AGENTIC.002",
+        "title": ["Compounding Skill Packs for Local Small Models"],
+        "abstract": "<jats:p>Data-level compounding deduplicates skills and examples.</jats:p>",
+        "URL": "https://doi.org/10.5555/AGENTIC.002",
+        "published": {"date-parts": [[2025, 2, 1]]},
+        "author": [{"given": "D.", "family": "Fixture"}],
+        "container-title": ["Fixture Journal"]
+      },
+      {
+        "DOI": "10.5555/agentic.004",
+        "title": ["Hermes Cron Patterns for Token-Free Daily Jobs"],
+        "abstract": "<jats:p>No-agent scripts deliver stdout directly without an LLM call.</jats:p>",
+        "URL": "https://doi.org/10.5555/agentic.004",
+        "published": {"date-parts": [[2025, 3, 1]]},
+        "author": [{"given": "G.", "family": "Fixture"}],
+        "container-title": ["Fixture Journal"]
+      }
+    ]
+  }
+}

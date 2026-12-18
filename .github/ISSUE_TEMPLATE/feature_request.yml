@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest a new free source, planner behaviour or LittleBit pipeline change
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is awkward or missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should change? For a new source include the endpoint, auth (must be keyless or free-tier), example response and the date you checked it.
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: Date you verified the endpoint is free
+      placeholder: YYYY-MM-DD
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Project constraints
+      options:
+        - label: This is Rust-only and adds no paid API or x402 payment path
+          required: true
+        - label: This keeps tests offline with fixtures and does not put keys in logs or git
+          required: true

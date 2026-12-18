@@ -1,0 +1,19 @@
+{
+  "result": {
+    "uids": ["111", "222"],
+    "111": {
+      "title": "Free PubMed Search for Literature Review Agents",
+      "pubdate": "2025 Jan",
+      "authors": [{"name": "H. Fixture"}],
+      "articleids": [{"idtype": "doi", "value": "10.5555/agentic.003"}],
+      "fulljournalname": "Fixture Medicine"
+    },
+    "222": {
+      "title": "Citation-Grounded Summaries in Clinical Research",
+      "pubdate": "2024 Dec",
+      "authors": [{"name": "I. Fixture"}],
+      "articleids": [],
+      "fulljournalname": "Fixture Medicine"
+    }
+  }
+}

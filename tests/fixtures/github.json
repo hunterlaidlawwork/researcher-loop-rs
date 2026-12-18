@@ -1,0 +1,23 @@
+{
+  "total_count": 2,
+  "items": [
+    {
+      "full_name": "fixture/research-loop",
+      "html_url": "https://github.com/fixture/research-loop",
+      "description": "A free research loop with cited digests",
+      "stargazers_count": 321,
+      "language": "Rust",
+      "pushed_at": "2025-05-01T00:00:00Z",
+      "topics": ["research", "agents", "rust"]
+    },
+    {
+      "full_name": "fixture/littlebit",
+      "html_url": "https://github.com/fixture/littlebit",
+      "description": "Local skill runtime and dataset builder",
+      "stargazers_count": 111,
+      "language": "Rust",
+      "pushed_at": "2025-05-02T00:00:00Z",
+      "topics": ["distillation", "local-models"]
+    }
+  ]
+}

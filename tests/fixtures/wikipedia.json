@@ -1,0 +1,18 @@
+{
+  "query": {
+    "search": [
+      {
+        "title": "Agentic research",
+        "snippet": "<span class=\"searchmatch\">Agentic</span> research uses planning loops and cited sources.",
+        "timestamp": "2025-01-01T00:00:00Z",
+        "size": 2048
+      },
+      {
+        "title": "Knowledge distillation",
+        "snippet": "A smaller student model learns from teacher outputs.",
+        "timestamp": "2024-06-01T00:00:00Z",
+        "size": 1024
+      }
+    ]
+  }
+}

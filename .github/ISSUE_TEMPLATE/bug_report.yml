@@ -1,0 +1,56 @@
+name: Bug report
+description: Something behaves differently from the manual or the README
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste API keys, `.env` contents, or private research output you do not want public.
+        Redact host paths if you do not want them public.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `research-worker --version`
+    validations:
+      required: true
+  - type: dropdown
+    id: command
+    attributes:
+      label: Command
+      options:
+        - run
+        - plan
+        - teach
+        - cron install
+        - install.sh
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Exact command, relevant output (keys redacted) and whether `--offline-fixtures` was used
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: OS and Rust version
+      placeholder: e.g. Linux x86_64, cargo 1.100.0
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I removed API keys, `.env` contents and private output from this report
+          required: true
+        - label: I am on the latest release or main
+          required: true

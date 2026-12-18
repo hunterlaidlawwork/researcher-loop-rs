@@ -1,0 +1,13 @@
+{
+  "id": "chatcmpl-fixture",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"queries\":[\"agentic research loop free apis\",\"daily literature digest small models\",\"keyless science api arxiv openalex\",\"local model distillation extractive dataset\"],\"follow_up_questions\":[\"Which free sources give abstracts without keys?\",\"How should extractive rows be validated before training?\"]}"
+      },
+      "finish_reason": "stop"
+    }
+  ]
+}

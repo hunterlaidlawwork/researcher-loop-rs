@@ -1,0 +1,12 @@
+<PubmedArticleSet>
+  <PubmedArticle>
+    <MedlineCitation><PMID>111</PMID><Article><Abstract>
+      <AbstractText Label="BACKGROUND">Free PubMed search supports literature review agents.</AbstractText>
+    </Abstract></Article></MedlineCitation>
+  </PubmedArticle>
+  <PubmedArticle>
+    <MedlineCitation><PMID>222</PMID><Article><Abstract>
+      <AbstractText>Citation-grounded summaries reduce unsupported claims.</AbstractText>
+    </Abstract></Article></MedlineCitation>
+  </PubmedArticle>
+</PubmedArticleSet>

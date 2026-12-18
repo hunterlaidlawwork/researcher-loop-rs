@@ -1,0 +1,24 @@
+{
+  "meta": {"count": 2},
+  "results": [
+    {
+      "id": "https://openalex.org/W100",
+      "doi": "https://doi.org/10.5555/AGENTIC.001",
+      "title": "Free Agentic Research Loops and Citation Grounding",
+      "publication_date": "2025-01-02",
+      "abstract_inverted_index": {"Daily": [0], "loops": [1], "over": [2], "free": [3], "APIs": [4]},
+      "authorships": [{"author": {"display_name": "A. Fixture"}}],
+      "cited_by_count": 12,
+      "primary_location": {"source": {"display_name": "Fixture Journal"}}
+    },
+    {
+      "id": "https://openalex.org/W200",
+      "doi": "https://doi.org/10.5555/agentic.002",
+      "title": "Compounding Skill Packs for Local Small Models",
+      "publication_date": "2025-02-01",
+      "abstract_inverted_index": {"Compounding": [0], "packs": [1], "merges": [2], "data": [3]},
+      "authorships": [{"author": {"display_name": "D. Fixture"}}],
+      "cited_by_count": 3
+    }
+  ]
+}

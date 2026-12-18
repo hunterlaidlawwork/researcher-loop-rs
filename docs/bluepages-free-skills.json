@@ -1,0 +1,262 @@
+{
+  "source": "https://www.bluepages.ai/api/v1/capabilities",
+  "captured": "2026-12-18",
+  "note": "Snapshot of named research-category BluePages skills with pricing.model=free (price 0 USDC). The public catalog truncates listing tokens inside paid-invoke URLs, and direct /api/v1/invoke/<slug> calls without a listing token return \"Skill not found / listingPurchaseRequired\". The worker tries the keyless invoke URL and reports the honest error; it never pays x402 or lists a skill. 1267 total catalog entries were listed, 957 priced free, 310 paid; most pub-* entries are proxied public APIs.",
+  "catalog_total": 1267,
+  "free_priced": 957,
+  "paid_priced": 310,
+  "skills": [
+    {
+      "slug": "wikipedia-summary",
+      "name": "Wikipedia Summary",
+      "description": "Get Wikipedia article summaries for any topic. Returns title, extract, thumbnail, and page URL. Available in 300+ languages.",
+      "category": "research",
+      "pricing": {
+        "model": "free",
+        "price": 0,
+        "currency": "USDC"
+      },
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title"
+        ]
+      },
+      "endpoint": "https://bluepages.ai/api/v1/builtin/proxy?target=https%3A%2F%2Fen.wikipedia.org&path=%2Fapi%2Frest_v1%2Fpage%2Fsummary&method=GET",
+      "invoke": "https://www.bluepages.ai/api/v1/invoke/wikipedia-summary",
+      "catalog_invoke_redacted": true,
+      "tags": [
+        "wikipedia",
+        "knowledge",
+        "summary",
+        "encyclopedia"
+      ]
+    },
+    {
+      "slug": "dictionary-lookup",
+      "name": "English Dictionary",
+      "description": "Look up word definitions, phonetics, synonyms, antonyms, and usage examples. Free Dictionary API with audio pronunciation links.",
+      "category": "research",
+      "pricing": {
+        "model": "free",
+        "price": 0,
+        "currency": "USDC"
+      },
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "word": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "word"
+        ]
+      },
+      "endpoint": "https://bluepages.ai/api/v1/builtin/proxy?target=https%3A%2F%2Fapi.dictionaryapi.dev&path=%2Fapi%2Fv2%2Fentries%2Fen&method=GET",
+      "invoke": "https://www.bluepages.ai/api/v1/invoke/dictionary-lookup",
+      "catalog_invoke_redacted": true,
+      "tags": [
+        "dictionary",
+        "definitions",
+        "words",
+        "language",
+        "english"
+      ]
+    },
+    {
+      "slug": "nasa-apod",
+      "name": "NASA Astronomy Picture",
+      "description": "Get NASA's Astronomy Picture of the Day. Returns high-res image URL, title, and expert explanation. Historical archive available.",
+      "category": "research",
+      "pricing": {
+        "model": "free",
+        "price": 0,
+        "currency": "USDC"
+      },
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string"
+          }
+        }
+      },
+      "endpoint": "https://bluepages.ai/api/v1/builtin/proxy?target=https%3A%2F%2Fapi.nasa.gov&path=%2Fplanetary%2Fapod%3Fapi_key%3DDEMO_KEY&method=GET",
+      "invoke": "https://www.bluepages.ai/api/v1/invoke/nasa-apod",
+      "catalog_invoke_redacted": true,
+      "tags": [
+        "nasa",
+        "astronomy",
+        "space",
+        "images",
+        "science"
+      ]
+    },
+    {
+      "slug": "open-library-search",
+      "name": "Book Search",
+      "description": "Search millions of books by title, author, or ISBN. Returns cover images, publication dates, publishers, and edition data from Open Library.",
+      "category": "research",
+      "pricing": {
+        "model": "free",
+        "price": 0,
+        "currency": "USDC"
+      },
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string"
+          },
+          "limit": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "q"
+        ]
+      },
+      "endpoint": "https://bluepages.ai/api/v1/builtin/proxy?target=https%3A%2F%2Fopenlibrary.org&path=%2Fsearch.json&method=GET",
+      "invoke": "https://www.bluepages.ai/api/v1/invoke/open-library-search",
+      "catalog_invoke_redacted": true,
+      "tags": [
+        "books",
+        "library",
+        "isbn",
+        "search",
+        "reading"
+      ]
+    },
+    {
+      "slug": "spacex-launches",
+      "name": "SpaceX Launch Data",
+      "description": "Get SpaceX launch history and upcoming launches. Rocket details, mission patches, landing outcomes, and webcast links.",
+      "category": "research",
+      "pricing": {
+        "model": "free",
+        "price": 0,
+        "currency": "USDC"
+      },
+      "inputs": {
+        "type": "object",
+        "properties": {}
+      },
+      "endpoint": "https://bluepages.ai/api/v1/builtin/proxy?target=https%3A%2F%2Fapi.spacexdata.com&path=%2Fv5%2Flaunches%2Flatest&method=GET",
+      "invoke": "https://www.bluepages.ai/api/v1/invoke/spacex-launches",
+      "catalog_invoke_redacted": true,
+      "tags": [
+        "spacex",
+        "rockets",
+        "launches",
+        "space"
+      ]
+    },
+    {
+      "slug": "arxiv-search",
+      "name": "ArXiv Paper Search",
+      "description": "Search and retrieve academic papers from ArXiv. Returns abstracts, authors, citations, and download links. Filter by category, date, and relevance.",
+      "category": "research",
+      "pricing": {
+        "model": "free",
+        "price": 0,
+        "currency": "USDC"
+      },
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "maxResults": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      },
+      "endpoint": "https://bluepages.ai/api/v1/builtin/echo",
+      "invoke": "https://www.bluepages.ai/api/v1/invoke/arxiv-search",
+      "catalog_invoke_redacted": true,
+      "tags": [
+        "research",
+        "papers",
+        "arxiv",
+        "academic",
+        "search"
+      ]
+    },
+    {
+      "slug": "whois-lookup",
+      "name": "Domain WHOIS Lookup",
+      "description": "Query WHOIS records for any domain. Returns registrar info, creation/expiry dates, nameservers, and registrant details where available.",
+      "category": "research",
+      "pricing": {
+        "model": "free",
+        "price": 0,
+        "currency": "USDC"
+      },
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "domain": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "domain"
+        ]
+      },
+      "endpoint": "https://bluepages.ai/api/v1/builtin/echo",
+      "invoke": "https://www.bluepages.ai/api/v1/invoke/whois-lookup",
+      "catalog_invoke_redacted": true,
+      "tags": [
+        "whois",
+        "domain",
+        "dns",
+        "lookup",
+        "research"
+      ]
+    },
+    {
+      "slug": "github-user-info",
+      "name": "GitHub User Lookup",
+      "description": "Look up GitHub user profiles. Returns repos, followers, bio, company, and recent activity. No authentication required.",
+      "category": "development",
+      "pricing": {
+        "model": "free",
+        "price": 0,
+        "currency": "USDC"
+      },
+      "inputs": {
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "username"
+        ]
+      },
+      "endpoint": "https://bluepages.ai/api/v1/builtin/proxy?target=https%3A%2F%2Fapi.github.com&path=%2Fusers&method=GET",
+      "invoke": "https://www.bluepages.ai/api/v1/invoke/github-user-info",
+      "catalog_invoke_redacted": true,
+      "tags": [
+        "github",
+        "profile",
+        "developer",
+        "social"
+      ]
+    }
+  ]
+}

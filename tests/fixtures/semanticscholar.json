@@ -1,0 +1,25 @@
+{
+  "total": 2,
+  "data": [
+    {
+      "paperId": "s2-1",
+      "title": "Keyless Science APIs for Agents",
+      "abstract": "A review of keyless endpoints including arXiv, OpenAlex, Crossref and PubMed.",
+      "url": "https://www.semanticscholar.org/paper/s2-1",
+      "externalIds": {"DOI": "10.5555/agentic.003"},
+      "year": 2025,
+      "authors": [{"name": "E. Fixture"}],
+      "venue": "FixtureConf"
+    },
+    {
+      "paperId": "s2-2",
+      "title": "Local Llama Server Benchmarks",
+      "abstract": "Throughput and memory measurements for tiny local models.",
+      "url": "https://www.semanticscholar.org/paper/s2-2",
+      "externalIds": {},
+      "year": 2024,
+      "authors": [{"name": "F. Fixture"}],
+      "venue": ""
+    }
+  ]
+}

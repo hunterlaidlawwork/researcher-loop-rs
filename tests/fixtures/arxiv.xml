@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>arXiv Query: all:free agentic research</title>
+  <entry>
+    <id>http://arxiv.org/abs/2501.00001v1</id>
+    <published>2025-01-02T00:00:00Z</published>
+    <title>Free Agentic Research Loops &amp; Citation Grounding</title>
+    <summary>We study how small local models can run daily research loops over free public APIs and cite every claim from source abstracts.</summary>
+    <author><name>A. Fixture</name></author>
+    <author><name>B. Fixture</name></author>
+    <arxiv:doi>10.5555/AGENTIC.001</arxiv:doi>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.00002v1</id>
+    <published>2025-01-03T00:00:00Z</published>
+    <title>Distilling Research Summaries into Tiny Models</title>
+    <summary>Extractive datasets from title and abstract improve tiny model faithfulness on literature review tasks.</summary>
+    <author><name>C. Fixture</name></author>
+  </entry>
+</feed>
