@@ -21,6 +21,14 @@
 
 ---
 
+## What this part is
+
+**What:** One Rust binary that turns a research topic into a cited markdown digest, per-item notes and an extractive JSONL dataset for a local LittleBit model using nine free keyless sources and free LLM seats.
+**Why:** Automates daily research that feeds LittleBit training with cited, provenance-labelled rows and no paid APIs or fabricated summaries.
+**Interfaces:** CLI `research-worker run --topic TEXT --per-source N`, `research-worker plan --topic TEXT`, `research-worker teach --profile researcher`, `research-worker cron install`; plugins agent skill free-research-loop, Hermes cron job researcher-free-loop, systemd user timer researcher-loop.timer
+**Health:** `research-worker --version && systemctl --user is-active researcher-loop.timer`
+**Depends on:** littlebit-hermes-rs · **Used by:** littlebit-hermes-rs · self-description: `stack-part.json`
+
 ## About
 
 Research is cheap to automate and expensive to trust. `research-worker` is one Rust binary that

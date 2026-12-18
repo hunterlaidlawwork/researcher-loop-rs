@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "name": "researcher-loop-rs",
+  "tagline": "Free research worker: cited digests, extractive LittleBit datasets, free LLM planning, zero paid APIs.",
+  "what_it_is": "One Rust binary that turns a research topic into a cited markdown digest, per-item notes and an extractive JSONL dataset for a local LittleBit model using nine free keyless sources and free LLM seats.",
+  "why_it_exists": "Automates daily research that feeds LittleBit training with cited, provenance-labelled rows and no paid APIs or fabricated summaries.",
+  "who_uses_it": [
+    "the researcher Hermes profile",
+    "the LittleBit distill pipeline"
+  ],
+  "inputs": [
+    "research topic",
+    "nine free public APIs (BluePages free skills, arXiv, OpenAlex, Semantic Scholar, Crossref, PubMed, Hugging Face, GitHub, Wikipedia)",
+    "free LLM seats for query planning"
+  ],
+  "outputs": [
+    "~/.local/share/researcher-loop/library/<date>/digest.md and items/",
+    "~/.local/share/researcher-loop/datasets/researcher-<date>.jsonl",
+    "researcher-loop.timer and Hermes cron job researcher-free-loop"
+  ],
+  "interfaces": {
+    "cli": [
+      "research-worker run --topic TEXT --per-source N",
+      "research-worker plan --topic TEXT",
+      "research-worker teach --profile researcher",
+      "research-worker cron install"
+    ],
+    "http": [],
+    "plugins": [
+      "agent skill free-research-loop",
+      "Hermes cron job researcher-free-loop",
+      "systemd user timer researcher-loop.timer"
+    ]
+  },
+  "health_check": "research-worker --version && systemctl --user is-active researcher-loop.timer",
+  "install": "./install.sh",
+  "depends_on": [
+    "littlebit-hermes-rs"
+  ],
+  "used_by": [
+    "littlebit-hermes-rs"
+  ],
+  "license": "MIT",
+  "repo": "https://github.com/hunterlaidlawwork/researcher-loop-rs"
+}
