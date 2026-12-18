@@ -9,7 +9,7 @@
 
 [![Rust](https://img.shields.io/badge/rust-2021-orange?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org)
 [![CI](https://img.shields.io/github/actions/workflow/status/hunterlaidlawwork/researcher-loop-rs/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/hunterlaidlawwork/researcher-loop-rs/actions/workflows/ci.yml)
-[![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+[![license](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue?style=flat-square)](#license)
 [![platform](https://img.shields.io/badge/platform-Linux%20x86__64-9aa7b4?style=flat-square&logo=linux&logoColor=white)](#requirements)
 [![sources](https://img.shields.io/badge/free%20sources-9-2ea043?style=flat-square)](#sources)
 [![paid APIs](https://img.shields.io/badge/paid%20APIs-none-8a5cf6?style=flat-square)](#free-only-by-construction)
@@ -264,6 +264,8 @@ Thank you to everyone whose work this part stands on.
 
 People and roles: [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
+Original code in this repository is dual-licensed MIT OR Apache-2.0 — see LICENSE-MIT and LICENSE-APACHE; third-party work keeps its own licence.
+
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT OR Apache-2.0 — see [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE).

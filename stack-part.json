@@ -40,6 +40,6 @@
   "used_by": [
     "littlebit-hermes-rs"
   ],
-  "license": "MIT",
+  "license": "MIT OR Apache-2.0",
   "repo": "https://github.com/hunterlaidlawwork/researcher-loop-rs"
 }
