@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/hero.svg" width="1200" alt="researcher-loop-rs — free research worker with cited digests">
+
 <pre>
 █▀█ █▀▀ █▀ █▀▀ █▀█ █▀█ █▀▀ █░█ █▀▀ █▀█
 █▀▄ ██▄ ▄█ ██▄ █▀█ █▀█ ██▄ █▀█ ██▄ █▀▄
